@@ -6,43 +6,29 @@
     <title>Pantaskan - Tetap Pantas di Setiap Aktivitas</title>
     <meta name="description" content="Platform kurasi padu padan outfit serbaguna untuk sekolah, kuliah, dan kerja. Beli langsung di Shopee terpercaya atau konsultasi gaya gratis bersama Stylist Pantaskan.">
     <link rel="canonical" href="https://pantaskan.my.id">
-    <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Google Fonts (Playfair Display & Plus Jakarta Sans) -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- AOS (Animate On Scroll) CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center" onclick="switchTab('home')" title="Kembali ke Homepage">
+            <a class="navbar-brand d-flex align-items-center" href="index.html" title="Kembali ke Homepage">
                 <img src="Asset/logo.png" alt="Pantaskan Logo" class="navbar-logo" style="max-height: 40px; width: auto; object-fit: contain;">
             </a>
-            
             <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto gap-2 mt-3 mt-lg-0">
-                    <li class="nav-item">
-                        <button class="nav-link border-0 bg-transparent" id="nav-about" onclick="switchTab('about')">Tentang Kami</button>
-                    </li>
-                    <li class="nav-item">
-                        <button class="nav-link border-0 bg-transparent" id="nav-katalog" onclick="switchTab('katalog')">Katalog</button>
-                    </li>
-                    <li class="nav-item">
-                        <button class="nav-link border-0 bg-transparent" id="nav-review" onclick="switchTab('review')">Review</button>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="/artikel/">Artikel</a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link" href="tentang-kami.html">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="review.html">Review</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artikel.html">Artikel</a></li>
                 </ul>
             </div>
         </div>
@@ -55,293 +41,93 @@
         </div>
     </div>
 
-    <!-- HALAMAN: HOME -->
-    <div id="page-home">
-        <!-- HERO SECTION -->
-        <section class="hero-section text-center">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10" data-aos="fade-up" data-aos-duration="900">
-                        <span class="text-uppercase fw-bold text-muted d-block mb-2" style="font-size: 0.75rem; letter-spacing: 2px;">Editorial Volume 01 &bull; Sekolah, Kuliah & Kerja</span>
-                        <h1 class="hero-title mb-3">Tampil <span>"Pantas"</span> di Setiap Aktivitas</h1>
-                        <p class="hero-subtitle mb-4">
-                            Nggak perlu bingung lagi mau pakai baju apa buat seharian. Temukan kurasi setelan outfit serbaguna untuk semua agendamu, beli langsung di Shopee, atau konsultasikan gaya personalmu gratis bersama Stylist kami!
+    <!-- HERO SECTION -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="fade-up" data-aos-duration="900">
+                    <span class="text-uppercase fw-bold text-muted d-block mb-2" style="font-size: 0.75rem; letter-spacing: 2px;">Editorial Volume 01 &bull; Sekolah, Kuliah & Kerja</span>
+                    <h1 class="hero-title mb-3">Tampil <span>"Pantas"</span> di Setiap Aktivitas</h1>
+                    <p class="hero-subtitle mb-4">
+                        Nggak perlu bingung lagi mau pakai baju apa buat seharian. Temukan kurasi setelan outfit serbaguna untuk semua agendamu, beli langsung di Shopee, atau konsultasikan gaya personalmu gratis bersama Stylist kami!
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mb-4">
+                        <a href="katalog.html" class="btn btn-custom-dark"><i class="fa-solid fa-border-all me-2"></i> Jelajahi Katalog</a>
+                        <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20berkonsultasi%20mengenai%20rekomendasi%20padu%20padan%20outfit%20untuk%20aktivitas%20harian%20saya.%20Mohon%20bantuannya ya!" target="_blank" rel="noopener noreferrer" class="btn btn-custom-dark" style="background-color: var(--primary-sage);"><i class="fa-brands fa-whatsapp me-2"></i> Konsultasi Stylist Gratis</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTO-SCROLLING EDITORIAL CARDS SECTION -->
+    <section class="creativox-slider-section">
+        <div class="container-fluid px-0">
+            <div class="creativox-track">
+                <div class="work-card"><img src="Asset/s112.jpg" alt="Look 1" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s113.jpg" alt="Look 2" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s114.jpg" alt="Look 3" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s115.jpg" alt="Look 4" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s116.jpg" alt="Look 5" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s168.jpg" alt="Look 1" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s167.jpg" alt="Look 2" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s169.jpg" alt="Look 3" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s170.jpg" alt="Look 4" class="work-card-img"></div>
+                <div class="work-card"><img src="Asset/s171.jpg" alt="Look 5" class="work-card-img"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION KURASI REKOMENDASI OUTFIT (4 CARD) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-4" data-aos="fade-up">
+                <div>
+                    <span class="text-uppercase fw-bold text-muted" style="font-size: 0.7rem; letter-spacing: 1.5px;">Curated Collection</span>
+                    <h3 class="fw-bold fs-3 mb-1 brand-heading">Kurasi Rekomendasi Outfit</h3>
+                    <p class="text-muted small mb-0">Rekomendasi set busana favorit untuk efisiensi dan mobilitas harian</p>
+                </div>
+                <a href="katalog.html" class="btn btn-link text-decoration-none fw-semibold p-0 small text-dark">Lihat Semua Katalog <i class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+            <div class="row g-3 g-md-4" id="home-katalog-grid" data-aos="fade-up" data-aos-delay="150"></div>
+        </div>
+    </section>
+
+    <!-- SECTION APLIKASI MOBILE -->
+    <section class="py-5 border-top border-bottom" style="background: rgba(255,255,255,0.6); backdrop-filter: blur(10px);">
+        <div class="container py-3">
+            <div class="app-feature-box shadow-sm" data-aos="fade-up">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-7">
+                        <span class="text-muted small fw-bold text-uppercase mb-2 d-block" style="letter-spacing: 1px;">Aplikasi Mobile Pantaskan</span>
+                        <h2 class="fw-bold fs-2 mb-3 brand-heading">Solusi Kemudahan Padu Padan Outfit dalam Genggaman</h2>
+                        <p class="text-muted small mb-4" style="line-height: 1.7;">
+                            Nikmati kemudahan menemukan rekomendasi outfit dan layanan Virtual Stylist langsung dari smartphone kamu. Terintegrasi penuh untuk transaksi cepat di Shopee tanpa perlu berpindah platform.
                         </p>
-                        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mb-4">
-                            <button class="btn btn-custom-dark" onclick="switchTab('katalog')"><i class="fa-solid fa-border-all me-2"></i> Jelajahi Katalog</button>
-                            <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20berkonsultasi%20mengenai%20rekomendasi%20padu%20padan%20outfit%20untuk%20aktivitas%20harian%20saya.%20Mohon%20bantuannya ya!" target="_blank" rel="noopener noreferrer" class="btn btn-custom-dark" style="background-color: var(--primary-sage);"><i class="fa-brands fa-whatsapp me-2"></i> Konsultasi Stylist Gratis</a>
-                        </div>
+                        <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20menanyakan%20informasi%20terkait%20aplikasi%20mobile%20Pantaskan.%20Mohon%20penjelasannya ya!" target="_blank" rel="noopener noreferrer" class="btn btn-custom-dark">
+                            <i class="fa-brands fa-whatsapp me-2"></i> Tanya Stylist via WhatsApp
+                        </a>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- AUTO-SCROLLING EDITORIAL CARDS SECTION -->
-        <section class="creativox-slider-section">
-            <div class="container-fluid px-0">
-                <div class="creativox-track">
-                    <div class="work-card"><img src="Asset/s112.jpg" alt="Look 1" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s113.jpg" alt="Look 2" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s114.jpg" alt="Look 3" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s115.jpg" alt="Look 4" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s116.jpg" alt="Look 5" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s168.jpg" alt="Look 1" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s167.jpg" alt="Look 2" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s169.jpg" alt="Look 3" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s170.jpg" alt="Look 4" class="work-card-img"></div>
-                    <div class="work-card"><img src="Asset/s171.jpg" alt="Look 5" class="work-card-img"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION KURASI REKOMENDASI OUTFIT (4 CARD) -->
-        <section class="py-5">
-            <div class="container">
-                <div class="d-flex justify-content-between align-items-end mb-4" data-aos="fade-up">
-                    <div>
-                        <span class="text-uppercase fw-bold text-muted" style="font-size: 0.7rem; letter-spacing: 1.5px;">Curated Collection</span>
-                        <h3 class="fw-bold fs-3 mb-1 brand-heading">Kurasi Rekomendasi Outfit</h3>
-                        <p class="text-muted small mb-0">Rekomendasi set busana favorit untuk efisiensi dan mobilitas harian</p>
-                    </div>
-                    <button class="btn btn-link text-decoration-none fw-semibold p-0 small text-dark" onclick="switchTab('katalog')">Lihat Semua Katalog <i class="fa-solid fa-arrow-right ms-1"></i></button>
-                </div>
-                <div class="row g-3 g-md-4" id="home-katalog-grid" data-aos="fade-up" data-aos-delay="150"></div>
-            </div>
-        </section>
-
-        <!-- SECTION APLIKASI MOBILE -->
-        <section class="py-5 border-top border-bottom" style="background: rgba(255,255,255,0.6); backdrop-filter: blur(10px);">
-            <div class="container py-3">
-                <div class="app-feature-box shadow-sm" data-aos="fade-up">
-                    <div class="row align-items-center gy-4">
-                        <div class="col-lg-7">
-                            <span class="text-muted small fw-bold text-uppercase mb-2 d-block" style="letter-spacing: 1px;">Aplikasi Mobile Pantaskan</span>
-                            <h2 class="fw-bold fs-2 mb-3 brand-heading">Solusi Kemudahan Padu Padan Outfit dalam Genggaman</h2>
-                            <p class="text-muted small mb-4" style="line-height: 1.7;">
-                                Nikmati kemudahan menemukan rekomendasi outfit dan layanan Virtual Stylist langsung dari smartphone kamu. Terintegrasi penuh untuk transaksi cepat di Shopee tanpa perlu berpindah platform.
-                            </p>
-                            <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20menanyakan%20informasi%20terkait%20aplikasi%20mobile%20Pantaskan.%20Mohon%20penjelasannya ya!" target="_blank" rel="noopener noreferrer" class="btn btn-custom-dark">
-                                <i class="fa-brands fa-whatsapp me-2"></i> Tanya Stylist via WhatsApp
-                            </a>
-                        </div>
-                        <div class="col-lg-5 text-center">
-                            <div class="p-4 rounded-4 shadow mx-auto" style="max-width: 320px; background-color: var(--text-primary); color: white;">
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="fw-bold small brand-heading">Pantaskan App</span>
-                                    <span class="badge bg-light text-dark" style="font-size:0.6rem;">v2.4 Live</span>
-                                </div>
-                                <div class="bg-white text-dark p-3 rounded-3 text-start mb-2">
-                                    <small class="fw-bold d-block" style="color: var(--primary-sage);">⚡ Preset Outfit Aktivitas</small>
-                                    <span style="font-size:0.75rem;" class="text-muted">Kuliah Pagi -> Nongkrong Cafe</span>
-                                </div>
-                                <div class="bg-white text-dark p-3 rounded-3 text-start">
-                                    <small class="text-danger fw-bold d-block">🛍️ Katalog Pilihan & Mix Match</small>
-                                    <span style="font-size:0.75rem;" class="text-muted">Setelan terkurasi siap checkout via Shopee</span>
-                                </div>
+                    <div class="col-lg-5 text-center">
+                        <div class="p-4 rounded-4 shadow mx-auto" style="max-width: 320px; background-color: var(--text-primary); color: white;">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="fw-bold small brand-heading">Pantaskan App</span>
+                                <span class="badge bg-light text-dark" style="font-size:0.6rem;">v2.4 Live</span>
+                            </div>
+                            <div class="bg-white text-dark p-3 rounded-3 text-start mb-2">
+                                <small class="fw-bold d-block" style="color: var(--primary-sage);">⚡ Preset Outfit Aktivitas</small>
+                                <span style="font-size:0.75rem;" class="text-muted">Kuliah Pagi -> Nongkrong Cafe</span>
+                            </div>
+                            <div class="bg-white text-dark p-3 rounded-3 text-start">
+                                <small class="text-danger fw-bold d-block">🛍️ Katalog Pilihan & Mix Match</small>
+                                <span style="font-size:0.75rem;" class="text-muted">Setelan terkurasi siap checkout via Shopee</span>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-    </div>
-
-    <!-- HALAMAN: TENTANG KAMI -->
-    <div id="page-about" class="d-none py-5">
-        <div class="container py-3">
-            <div class="row justify-content-center mb-5" data-aos="fade-up">
-                <div class="col-lg-10">
-                    <div class="about-manifesto-box text-center">
-                        <span class="text-uppercase fw-bold text-muted d-block mb-3" style="font-size: 0.75rem; letter-spacing: 2.5px;">The Pantaskan Manifesto</span>
-                        <h2 class="fw-bold fs-1 mb-4 brand-heading" style="line-height: 1.3;">Bukan Sekadar Berpakaian, Tapi Merasa Siap Menghadapi Setiap Peran.</h2>
-                        <p class="text-muted small leading-relaxed mx-auto mb-0" style="max-width: 780px; line-height: 1.85; font-size: 1rem;">
-                            Pantaskan lahir dari keresahan anak sekolah, mahasiswa, hingga first jobber yang punya mobilitas harian tanpa batas. Dari kelas pagi, ruang kuliah, meeting pertama di kafe, hingga hangout malam hari—kamu tak perlu bingung bawa baju ganti berlebihan. Kami mengurasi setelan busana transisi yang serbaguna, stylish, ramah kantong, dan terhubung langsung ke Official Store Shopee terpercaya.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row g-4 mb-5" data-aos="fade-up" data-aos-delay="100">
-                <div class="col-md-4">
-                    <div class="about-feature-card text-center shadow-sm">
-                        <div class="feature-icon mx-auto"><i class="fa-solid fa-shirt"></i></div>
-                        <h5 class="fw-bold fs-6 mb-2">Desain Transisi Versatile</h5>
-                        <p class="text-muted small mb-0">Satu set pakaian fleksibel untuk dua atau lebih agenda berbeda dalam sehari tanpa terlihat salah kostum.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="about-feature-card text-center shadow-sm">
-                        <div class="feature-icon mx-auto"><i class="fa-solid fa-bag-shopping"></i></div>
-                        <h5 class="fw-bold fs-6 mb-2">Kurasi Shopee Terpercaya</h5>
-                        <p class="text-muted small mb-0">Seluruh koleksi dikurasi dari Shopee Star/Mall Seller pilihan dengan standar bahan berkualitas dan harga rasional.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="about-feature-card text-center shadow-sm">
-                        <div class="feature-icon mx-auto"><i class="fa-regular fa-comments"></i></div>
-                        <h5 class="fw-bold fs-6 mb-2">Konsultasi Virtual Stylist</h5>
-                        <p class="text-muted small mb-0">Bingung bentuk tubuh atau budget terbatas? Tim Stylist kami siap mendampingi via WhatsApp & Mobile App secara gratis.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="cta-banner text-center my-4 shadow-sm" data-aos="zoom-in">
-                <h4 class="fw-bold fs-4 mb-2 brand-heading">Siap Tampil Lebih Percaya Diri Hari Ini?</h4>
-                <p class="text-muted small mb-4">Mari berdiskusi dengan Stylist kami atau temukan inspirasi gaya dari katalog lengkap.</p>
-                <div class="d-flex justify-content-center gap-3">
-                    <button class="btn btn-custom-dark" onclick="switchTab('katalog')">Lihat Katalog</button>
-                    <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20berkonsultasi%20mengenai%20pilihan%20outfit%20terbaik.%20Mohon%20rekomendasinya ya!" target="_blank" rel="noopener noreferrer" class="btn btn-custom-dark" style="background-color: var(--primary-sage);">Hubungi Stylist</a>
-                </div>
-            </div>
         </div>
-    </div>
-
-    <!-- HALAMAN: KATALOG -->
-    <div id="page-katalog" class="d-none py-5">
-        <div class="container py-3">
-            <div class="text-center mb-4">
-                <span class="text-uppercase fw-bold text-muted d-block mb-2" style="font-size: 0.75rem; letter-spacing: 2px;">Lookbook Directory</span>
-                <h2 class="fw-bold fs-2 mb-2 brand-heading">Katalog & Lookbook Lengkap</h2>
-                <p class="text-muted small">Koleksi variasi busana transisi kurasi lengkap berdasarkan kategori pakaian</p>
-            </div>
-
-            <!-- Filter Kategori -->
-            <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
-                <button class="btn btn-sm btn-dark px-3 rounded-pill filter-btn active shadow-sm" style="background-color: var(--text-primary); border-color: var(--text-primary);" onclick="filterKatalog('all', this)">Semua Jenis</button>
-                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog('Atasan', this)">Atasan</button>
-                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog('Bawahan', this)">Bawahan</button>
-                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog(['Outer', 'Aksesoris'], this)">Outer & Aksesoris</button>
-                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog(['Tas', 'Alas Kaki'], this)">Tas & Alas Kaki</button>
-            </div>
-
-            <!-- GRID PRODUK KATALOG (100 Item) -->
-            <div class="row g-3 g-md-4" id="full-katalog-grid"></div>
-        </div>
-    </div>
-
-    <!-- HALAMAN: REVIEW (5 KARTU ABSTRAK WA, 5 KARTU ABSTRAK SHOPEE, & 10 SLIDER BUKTI TRANSAKSI) -->
-    <div id="page-review" class="d-none py-5">
-        <div class="container py-3">
-            <!-- HEADER REVIEW -->
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="text-uppercase fw-bold text-muted d-block mb-2" style="font-size: 0.75rem; letter-spacing: 2.5px;">Customer Experiences & Verified Transactions</span>
-                <h2 class="fw-bold fs-2 mb-2 brand-heading">Ulasan Pengguna & Bukti Nyata</h2>
-                <p class="text-muted small" style="max-width: 650px; margin: 0 auto;">Dokumentasi tangkapan layar obrolan konsultasi Stylist, ulasan pembeli Shopee, serta galeri bukti transaksi asli.</p>
-            </div>
-
-            <!-- KATEGORI 1: 5 KARTU ABSTRAK ISI SCREENSHOT CHAT WA -->
-            <div class="mb-5">
-                <h5 class="fw-bold brand-heading review-section-title" data-aos="fade-right"><i class="fa-brands fa-whatsapp text-success me-2"></i> Diskusi & Consultation Review (Screenshot)</h5>
-                <div class="row g-4 justify-content-center">
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                        <div class="review-card-abstract tilt-left h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s122.jpeg" alt="Bukti Chat WA 1" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                        <div class="review-card-abstract tilt-right h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s123.jpeg" alt="Bukti Chat WA 2" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                        <div class="review-card-abstract tilt-left h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s165.jpeg" alt="Bukti Chat WA 3" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
-                        <div class="review-card-abstract tilt-right h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s166.jpeg" alt="Bukti Chat WA 4" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
-                        <div class="review-card-abstract tilt-left h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s123.jpeg" alt="Bukti Chat WA 5" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- KATEGORI 2: 5 KARTU ABSTRAK ISI SCREENSHOT ULASAN SHOPEE -->
-            <div class="mb-5">
-                <h5 class="fw-bold brand-heading review-section-title" data-aos="fade-right"><i class="fa-solid fa-bag-shopping text-danger me-2"></i> Verified Shopee Buyer Reviews (Screenshot)</h5>
-                <div class="row g-4 justify-content-center">
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                        <div class="review-card-abstract tilt-right h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s126.jpeg" alt="Ulasan Shopee 1" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                        <div class="review-card-abstract tilt-left h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s125.jpeg" alt="Ulasan Shopee 2" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                        <div class="review-card-abstract tilt-right h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s124.jpeg" alt="Ulasan Shopee 3" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
-                        <div class="review-card-abstract tilt-left h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s128.jpeg" alt="Ulasan Shopee 4" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
-                        <div class="review-card-abstract tilt-right h-100">
-                            <i class="fa-solid fa-quote-right review-quote-icon"></i>
-                            <img src="Asset/s129.jpeg" alt="Ulasan Shopee 5" class="w-100 rounded-3 shadow-sm" style="aspect-ratio: 4/5; object-fit: cover;">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- KATEGORI 3: SLIDER 10 BUKTI TRANSAKSI & CHAT BERGERAK KANAN-KIRI -->
-            <div class="pt-4 border-top" data-aos="fade-up">
-                <div class="text-center mb-3">
-                    <span class="text-uppercase fw-bold text-muted d-block mb-1" style="font-size: 0.75rem; letter-spacing: 2px;">Verified Proofs Gallery</span>
-                    <h3 class="fw-bold fs-3 brand-heading mb-1">Galeri 10 Bukti Transaksi & Resi</h3>
-                    <p class="text-muted small mb-0">Tangkapan layar transaksi terverifikasi dan resi pengiriman real</p>
-                </div>
-
-                <div class="creativox-slider-section py-3 border-0">
-                    <div class="container-fluid px-0">
-                        <div class="creativox-track">
-                            <!-- 10 Bukti Gambar Berbeda + Duplikasi Looping Seamless -->
-                            <div class="work-card"><img src="Asset/s120.jpeg" alt="Bukti 1" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s121.jpeg" alt="Bukti 2" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s160.jpeg" alt="Bukti 3" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s161.jpeg" alt="Bukti 4" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s162.jpeg" alt="Bukti 5" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s163.jpeg" alt="Bukti 6" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s164.jpeg" alt="Bukti 7" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s172.jpeg" alt="Bukti 8" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s173.jpeg" alt="Bukti 9" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s162.jpeg" alt="Bukti 10" class="work-card-img"></div>
-                            <!-- DUPLIKASI AGAR LOOPING MULUS TANPA PUTUS -->
-                            <div class="work-card"><img src="Asset/s120.jpeg" alt="Bukti 1" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s121.jpeg" alt="Bukti 2" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s160.jpeg" alt="Bukti 3" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s161.jpeg" alt="Bukti 4" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s162.jpeg" alt="Bukti 5" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s163.jpeg" alt="Bukti 6" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s164.jpeg" alt="Bukti 7" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s172.jpeg" alt="Bukti 8" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s173.jpeg" alt="Bukti 9" class="work-card-img"></div>
-                            <div class="work-card"><img src="Asset/s162.jpeg" alt="Bukti 10" class="work-card-img"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    </section>
 
     <!-- FLOATING WHATSAPP BUTTON -->
     <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20berkonsultasi%20terkait%20pilihan%20outfit%20dan%20memesan%20produk%20kami.%20Mohon%20bantuannya ya!" target="_blank" rel="noopener noreferrer" class="floating-wa shadow-lg">
@@ -354,7 +140,7 @@
         <div class="container">
             <div class="row gy-4 mb-4">
                 <div class="col-md-5 text-center text-md-start">
-                    <a onclick="switchTab('home')" class="d-inline-block mb-3 cursor-pointer" title="Kembali ke Homepage">
+                    <a href="index.html" class="d-inline-block mb-3" title="Kembali ke Homepage">
                         <img src="Asset/logo.png" alt="Logo Pantaskan" style="height: 36px; width: auto;">
                     </a>
                     <p class="text-muted small mb-3" style="max-width: 360px; font-size: 0.84rem; line-height:1.6;">
@@ -368,17 +154,16 @@
                         <a href="https://mycollection.shop/collectionverooo" target="_blank" rel="noopener noreferrer" class="social-link" title="Shopee Store"><i class="fa-solid fa-bag-shopping"></i></a>
                     </div>
                 </div>
-
                 <div class="col-md-3 text-center text-md-start">
                     <h6 class="fw-bold text-dark mb-3 small">Navigasi Utama</h6>
                     <ul class="list-unstyled small mb-0 d-flex flex-column gap-2" style="font-size:0.85rem;">
-                        <li><a onclick="switchTab('home')">Home</a></li>
-                        <li><a onclick="switchTab('about')">Tentang Kami</a></li>
-                        <li><a onclick="switchTab('katalog')">Katalog Outfit</a></li>
-                        <li><a onclick="switchTab('review')">Review</a></li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="katalog.html">Katalog Outfit</a></li>
+                        <li><a href="review.html">Review</a></li>
+                        <li><a href="artikel.html">Artikel</a></li>
                     </ul>
                 </div>
-
                 <div class="col-md-4 text-center text-md-start">
                     <h6 class="fw-bold text-dark mb-3 small">Identitas Bisnis & Kontak</h6>
                     <p class="text-muted small mb-2" style="font-size:0.85rem;"><i class="fa-solid fa-envelope me-2"></i> pantaskanproject@gmail.com</p>
@@ -386,7 +171,6 @@
                     <p class="text-muted small mb-0" style="font-size:0.85rem;"><i class="fa-solid fa-location-dot me-2"></i> Surakarta, Indonesia</p>
                 </div>
             </div>
-
             <hr class="my-4" style="border-color: var(--border-color);">
             <div class="row align-items-center gy-2">
                 <div class="col-md-6 text-center text-md-start">
@@ -399,247 +183,8 @@
         </div>
     </footer>
 
-    <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- AOS (Animate On Scroll) JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <script>
-        // Inisialisasi AOS Animation
-        AOS.init({
-            duration: 800,
-            once: true
-        });
-
-        /* 1. DATA PRODUK KATALOG (100 ITEM) */
-        const productTemplates = [
-            { title: "Ribbon Top y2k", cat: "Atasan", price: "Rp68.553", img: "Asset/s2.webp", link: "https://shopee.co.id/product/342004426/27450229762?affiliate_seller_voucher_token=3Yrr9Jdp5hGMkU9DCtfrUZAjmDJiKJowaZMn9pXFKoQ8X&channel_code=MyCollection" },
-            { title: "Sweater Rajut Wanita", cat: "Atasan", price: "Rp59.509", img: "Asset/s104.webp", link: "https://s.shopee.co.id/3LRYAr14KO?share_channel_code=1" },
-            { title: "Kaos Pria Strip Two Lane", cat: "Atasan", price: "Rp52.500", img: "Asset/s136.webp", link: "https://s.shopee.co.id/9APieW50wC?share_channel_code=1" },
-            { title: "Kemeja Katun Loose Fit", cat: "Atasan", price: "Rp119.000", img: "Asset/s6.webp", link: "https://shopee.co.id/product/542683911/18578137335?channel_code=MyCollection" },
-            { title: "Hoodie", cat: "Atasan", price: "Rp99.750", img: "Asset/s7.webp", link: "https://shopee.co.id/product/285244527/19308033208?channel_code=MyCollection" },
-            { title: "Cottongo Kemeja Panjang Pria Linen", cat: "Atasan", price: "Rp179.000", img: "Asset/s8.webp", link: "https://shopee.co.id/product/54893689/2434711910?channel_code=MyCollection" },
-            { title: "Kemeja Stripe Oversize Pria Lengan Panjang", cat: "Atasan", price: "Rp115.000", img: "Asset/s9.webp", link: "https://shopee.co.id/product/951799285/26404265624?channel_code=MyCollection" },
-            { title: "DENIM OVERSIZED SHIRT", cat: "Atasan", price: "Rp199.900", img: "Asset/s10.webp", link: "https://shopee.co.id/product/988805007/27655337699?channel_code=MyCollection" },
-            { title: "Crop Top Basic Casual", cat: "Atasan", price: "Rp37.685", img: "Asset/s11.webp", link: "https://shopee.co.id/product/804537324/11197918826?channel_code=MyCollection" },
-            { title: "Korean Knitwear Sweater", cat: "Atasan", price: "Rp147.000", img: "Asset/s12.webp", link: "https://shopee.co.id/product/1338930555/26266681359?channel_code=MyCollection" },
-            { title: "Tanktop Ribbed Knit Drape Top Cowl Neck Off Shoulder", cat: "Atasan", price: "Rp45.000", img: "Asset/s13.webp", link: "https://shopee.co.id/product/797769650/26204691436?channel_code=MyCollection" },
-            { title: "DENIM KEMEJA", cat: "Atasan", price: "Rp94.900", img: "Asset/s23.webp", link: "https://shopee.co.id/product/702276586/41506367500?channel_code=MyCollection" },
-            { title: "LONGSLEEVE HENLEY Knit Blouse", cat: "Atasan", price: "Rp27.934", img: "Asset/s105.webp", link: "https://s.shopee.co.id/8V9eKS3rV7?share_channel_code=1" },
-            { title: "ZIPPER BLOUSE", cat: "Atasan", price: "Rp59.999", img: "Asset/s106.webp", link: "https://s.shopee.co.id/5fpSxDFrv9?share_channel_code=1" },
-            { title: "Polo Shirt", cat: "Atasan", price: "Rp36.975", img: "Asset/s137.webp", link: "https://s.shopee.co.id/2gCEuvT3Jt?share_channel_code=1" },
-            { title: "Sweater Crewneck Atasan", cat: "Atasan", price: "Rp48.909", img: "Asset/s138.webp", link: "https://s.shopee.co.id/8KqbgA12Yc?share_channel_code=1" },
-            { title: "Crop One Shoulder Wanita", cat: "Atasan", price: "Rp42.999", img: "Asset/s139.webp", link: "https://s.shopee.co.id/4Vdt7Chvln?share_channel_code=1" },
-            { title: "Kaos BerKerah Polo Salur", cat: "Atasan", price: "Rp35.800", img: "Asset/s28.webp", link: "https://shopee.co.id/product/130978144/20782533300?channel_code=MyCollection" },
-            { title: "Blouse Top", cat: "Atasan", price: "Rp69.900", img: "Asset/s107.webp", link: "https://s.shopee.co.id/8AWnvz78HC?share_channel_code=1"},
-            { title: "KEMEJA BLUS YUKI KOMBINASI 2 WARNA", cat: "Atasan", price: "Rp39.107", img: "Asset/s37.webp", link: "https://s.shopee.co.id/5At4hKz8MX?share_channel_code=1" },
-            { title: "Top Knit Salur", cat: "Atasan", price: "Rp27.901", img: "Asset/s108.webp", link: "https://s.shopee.co.id/1qckOPBxYe?share_channel_code=1"},
-            { title: "Top Renda Blouse Wanita Motif Kotak", cat: "Atasan", price: "Rp34.901", img: "Asset/s38.webp", link: "https://s.shopee.co.id/AKbAqrDhzm?share_channel_code=1" },
-            { title: "Striped Shirt Top", cat: "Atasan", price: "Rp68.000", img: "Asset/s109.webp", link: "https://s.shopee.co.id/1VztzrAmvA?share_channel_code=1"},
-            { title: "American Y2K Slimfit Croptee", cat: "Atasan", price: "Rp47.000", img: "Asset/s111.webp", link: "https://s.shopee.co.id/2BFapdoIJa?share_channel_code=1" },
-            { title: "Atasan Cewek Crop Lengan Pendek", cat: "Atasan", price: "Rp48.020", img: "Asset/s110.webp", link: "https://s.shopee.co.id/3B87z3WHh8?share_channel_code=1"},
-            { title: "Rok Denim Wanita Pendek Polos Kasual", cat: "Bawahan", price: "Rp124.224", img: "Asset/s14.webp", link: "https://shopee.co.id/product/366055628/22561417709?channel_code=MyCollection" },
-            { title: "Celana Jeans Wanita Highwaist Straight Cut", cat: "Bawahan", price: "Rp79.900", img: "Asset/s15.webp", link: "https://shopee.co.id/product/159716084/43252230818?channel_code=MyCollection" },
-            { title: "Celana Jeans Pria Loose Pants Straight Baggy", cat: "Bawahan", price: "Rp105.300", img: "Asset/s16.webp", link: "https://shopee.co.id/product/1140201971/43550787021?channel_code=MyCollection" },
-            { title: "High Waist Mini Skirt Pleated Plain Rok", cat: "Bawahan", price: "Rp101.400", img: "Asset/s17.webp", link: "https://shopee.co.id/product/16108751/19875128969?channel_code=MyCollection" },
-            { title: "Rok Pendek Balon", cat: "Bawahan", price: "Rp63.360", img: "Asset/s18.webp", link: "https://shopee.co.id/product/1291176025/28420135450?channel_code=MyCollection" },
-            { title: "Loose Pants", cat: "Bawahan", price: "Rp110.569", img: "Asset/s19.webp", link: "https://shopee.co.id/product/601605914/20005074766?channel_code=MyCollection" },
-            { title: "MAXI SKIRT RUFLA RUFFLE REMPEL", cat: "Bawahan", price: "Rp59.999", img: "Asset/s33.webp", link: "https://shopee.co.id/product/11465979/26728624095?channel_code=MyCollection" },
-            { title: "Bellerose Skirt", cat: "Bawahan", price: "Rp65.000", img: "Asset/s152.webp", link: "https://s.shopee.co.id/4LKSzXBLEn?share_channel_code=1" },
-            { title: "Celana Pendek Pria Boardshort", cat: "Bawahan", price: "Rp78.900", img: "Asset/s1.webp", link: "https://s.shopee.co.id/5q8jw658TR?share_channel_code=1" },
-            { title: "Celana Bahan Formal Pria Slimfit", cat: "Bawahan", price: "Rp129.000", img: "Asset/s45.webp", link: "https://shopee.co.id/product/258266328/6594192211?channel_code=MyCollection" },
-            { title: "Celana panjang Chinos", cat: "Bawahan", price: "Rp96.715", img: "Asset/s148.webp", link: "https://s.shopee.co.id/5fpqaW2UVU?share_channel_code=1" },
-            { title: "Celana Jeans Panjang Wanita Highwaist Cutbray", cat: "Bawahan", price: "Rp129.592", img: "Asset/s48.webp", link: "https://shopee.co.id/product/366055628/21810820900?channel_code=MyCollection" },
-            { title: "Celana Joger Wanita", cat: "Bawahan", price: "Rp67.231", img: "Asset/s49.webp", link: "https://shopee.co.id/product/282506205/9619183841?channel_code=MyCollection" },
-            { title: "Celana Lavie Pants Kulot", cat: "Bawahan", price: "Rp57.999", img: "Asset/s153.webp", link: "https://s.shopee.co.id/3VlM0BS0tM?share_channel_code=1" },
-            { title: "Celana Panjang Baggy pants ", cat: "Bawahan", price: "Rp56.466", img: "Asset/s154.webp", link: "https://s.shopee.co.id/9pfPZIh6jO?share_channel_code=1" },
-            { title: "HighWaist Cutbray Jeans", cat: "Bawahan", price: "Rp127.499", img: "Asset/s155.webp", link: "https://s.shopee.co.id/20wYEwmCoM?share_channel_code=1" },
-            { title: "Polkadot Mini Skirt", cat: "Bawahan", price: "Rp29.250", img: "Asset/s159.webp", link: "https://s.shopee.co.id/1LgrS9AYEK?share_channel_code=1" },
-            { title: "Jeans Panjang Pria Washed Baggy", cat: "Bawahan", price: "Rp94.500", img: "Asset/s149.webp", link: "https://s.shopee.co.id/AKbg90VLv2?share_channel_code=1" },
-            { title: "Everyday Pants Stripe", cat: "Bawahan", price: "Rp34.453", img: "Asset/s41.webp", link: "https://s.shopee.co.id/1VzmLEsbUT?share_channel_code=1" },
-            { title: "Loose Pants Basic Pria", cat: "Bawahan", price: "Rp51.999", img: "Asset/s52.webp", link: "https://shopee.co.id/product/1055144108/26131890620?channel_code=MyCollection" },
-            { title: "Rok Polka Kombinasi Renda", cat: "Bawahan", price: "Rp105.000", img: "Asset/s158.webp", link: "https://s.shopee.co.id/9V2ZBAQxrE?share_channel_code=1" },
-            { title: "Jenny Pants Cullotes", cat: "Bawahan", price: "Rp74.833", img: "Asset/s156.webp", link: "https://s.shopee.co.id/1BNRFy6vHJ?share_channel_code=1" },
-            { title: "Everyday Pants Polkadot", cat: "Bawahan", price: "Rp39.999", img: "Asset/s157.webp", link: "https://s.shopee.co.id/3qOCQq6aK3?share_channel_code=1" },
-            { title: "Celana Jeans Panjang Pria", cat: "Bawahan", price: "Rp118.738", img: "Asset/s151.webp", link: "https://s.shopee.co.id/1BNRE4SOfK?share_channel_code=1" },
-            { title: "Celana Chino Panjang", cat: "Bawahan", price: "Rp100.650", img: "Asset/s150.webp", link: "https://s.shopee.co.id/5fpqaOnNOB?share_channel_code=1" },
-            { title: "Vest Knit", cat: "Outer", price: "Rp71.980", img: "Asset/s58.webp", link: "https://s.shopee.co.id/7KxZI0u8iA?share_channel_code=1" },
-            { title: "Kimora Vest", cat: "Outer", price: "Rp47.000", img: "Asset/s61.webp", link: "https://shopee.co.id/product/45543333/27207556157?channel_code=MyCollection" },
-            { title: "JEANS DENIM ROMPI WANITA", cat: "Outer", price: "Rp73.349", img: "Asset/s131.webp", link: "https://s.shopee.co.id/9fLokPtpgb?share_channel_code=1" },
-            { title: "Crown Work Jackets Denim", cat: "Outer", price: "Rp184.623", img: "Asset/s135.webp", link: "https://s.shopee.co.id/AAIFoOXqsn?share_channel_code=1" },
-            { title: "CLOVER VEST KNITWEAR BLACK", cat: "Outer", price: "Rp112.969", img: "Asset/s26.webp", link: "https://shopee.co.id/product/210499562/9888553546?channel_code=MyCollection" },
-            { title: "Jaket Bomber Crop Top Oversize", cat: "Outer", price: "Rp189.000", img: "Asset/s27.webp", link: "https://shopee.co.id/product/277381317/19772249173?channel_code=MyCollection" },
-            { title: "Blazer Crop Outer Wanita", cat: "Outer", price: "Rp62.950", img: "Asset/s134.webp", link: "https://s.shopee.co.id/30p5HXI8Ji?share_channel_code=1" },
-            { title: "Knit Wanita Lengan Panjang Basic Long Sleeve", cat: "Outer", price: "Rp49.000", img: "Asset/s3.webp", link: "https://shopee.co.id/product/870871971/25282257033?channel_code=MyCollection" },
-            { title: "Crop Zipper Jacket", cat: "Outer", price: "Rp48.900", img: "Asset/s54.webp", link: "https://s.shopee.co.id/113VkM7AoK?share_channel_code=1" },
-            { title: "Vest Batik", cat: "Outer", price: "Rp75.000", img: "Asset/s31.webp", link: "https://shopee.co.id/product/278143282/23759485071?channel_code=MyCollection" },
-            { title: "Luna Bordir Vest", cat: "Outer", price: "Rp114.900", img: "Asset/s5.webp", link: "https://shopee.co.id/product/10432508/42650878662?channel_code=MyCollection" },
-            { title: "ETNIK ROMPI OUTER", cat: "Outer", price: "Rp34.100", img: "Asset/s132.webp", link: "https://s.shopee.co.id/8AX2rlPOl6?share_channel_code=1" },
-            { title: "Vest batik jumputan mix brukat", cat: "Outer", price: "Rp22.500", img: "Asset/s130.webp", link: "https://s.shopee.co.id/9fLofgAv2W?share_channel_code=1" },
-            { title: "Vest Rajut", cat: "Outer", price: "Rp68.553", img: "Asset/s24.webp", link: "https://shopee.co.id/product/342004426/27450229762?channel_code=MyCollection" },
-            { title: "SORA Slimfit Nayeon Outer ", cat: "Outer", price: "Rp55.000", img: "Asset/s133.webp", link: "https://s.shopee.co.id/1gJhh9Bcoq?share_channel_code=1" },
-            { title: "Kacamata Retro/Bingkai Oval", cat: "Aksesoris", price: "Rp6.781", img: "Asset/s82.webp", link: "https://s.shopee.co.id/7VH5gwSfM0?share_channel_code=1" },
-            { title: "Kacamata", cat: "Aksesoris", price: "Rp27.160", img: "Asset/s83.webp", link: "https://s.shopee.co.id/9KijsUHF88?share_channel_code=1" },
-            { title: "Lace Ribbon Skirt", cat: "Aksesoris", price: "Rp49.700", img: "Asset/s85.webp", link: "https://s.shopee.co.id/4VdUHsJLnd?share_channel_code=1" },
-            { title: "Lace skirt satin", cat: "Aksesoris", price: "Rp24.000", img: "Asset/s86.webp", link: "https://s.shopee.co.id/9APJqTk4Wk?share_channel_code=1" },
-            { title: "Pasmina Meleyot Jersey", cat: "Aksesoris", price: "Rp15.999", img: "Asset/s87.webp", link: "https://s.shopee.co.id/9V2AFAopIe?share_channel_code=1" },
-            { title: "HEADBAND SCARF RENDA", cat: "Aksesoris", price: "Rp14.950", img: "Asset/s88.webp", link: "https://s.shopee.co.id/7VH5rbSnnu?share_channel_code=1" },
-            { title: "Jam Tangan Wanita", cat: "Aksesoris", price: "Rp25.900", img: "Asset/s89.webp", link: "https://s.shopee.co.id/3B86hoJxMX?share_channel_code=1" },
-            { title: "Kalung Wanita Aveline", cat: "Aksesoris", price: "Rp9.600", img: "Asset/s140.webp", link: "https://s.shopee.co.id/AAIFsiPpDN?share_channel_code=1" },
-            { title: "KAOS KAKI BLACK WHITE", cat: "Aksesoris", price: "Rp19.900", img: "Asset/s141.webp", link: "https://s.shopee.co.id/60SgvmEi6V?share_channel_code=1" },
-            { title: "Anting Tusuk Gaya Retro Vintage", cat: "Aksesoris", price: "Rp17.100", img: "Asset/s142.webp", link: "https://s.shopee.co.id/20wYAToWCa?share_channel_code=1" },
-            { title: "Tas Selempang Wanita ", cat: "Tas", price: "Rp37.900", img: "Asset/s77.webp", link: "https://s.shopee.co.id/8V9csree0M?share_channel_code=1" },
-            { title: "Tas Selempang Wanita Kulit Sintetis Glossy", cat: "Tas", price: "Rp61.900", img: "Asset/s78.webp", link: "https://s.shopee.co.id/8KqCgbqAMT?share_channel_code=1" },
-            { title: "Tas Selempang Corduroy ", cat: "Tas", price: "Rp33.868", img: "Asset/s93.webp", link: "https://s.shopee.co.id/1qcjAE5Abh?share_channel_code=1" },
-            { title: "Shoulder Bag Wanita", cat: "Tas", price: "Rp41.000", img: "Asset/s94.webp", link: "https://s.shopee.co.id/3g4NLcSF1R?share_channel_code=1" },
-            { title: "TOTEBAG WANITA", cat: "Tas", price: "Rp27.999", img: "Asset/s95.webp", link: "https://s.shopee.co.id/113cAnn9yH?share_channel_code=1" },
-            { title: "Tas selempang wanita kanvas", cat: "Tas", price: "Rp58.000", img: "Asset/s96.webp", link: "https://s.shopee.co.id/7AeFW9lcdd?share_channel_code=1" },
-            { title: "Ransel Wanita Jepang", cat: "Tas", price: "Rp82.900", img: "Asset/s97.webp", link: "https://s.shopee.co.id/W7LZwEf8R?share_channel_code=1" },
-            { title: "Tas Karet", cat: "Tas", price: "Rp39.999", img: "Asset/s98.webp", link: "https://s.shopee.co.id/1qcjAQLZ6H?share_channel_code=1" },
-            { title: "Sevine Elora Slingbag", cat: "Tas", price: "Rp56.900", img: "Asset/s99.webp", link: "https://s.shopee.co.id/40hDkR9cbQ?share_channel_code=1" },
-            { title: "Tote Bag Tas Lipat", cat: "Tas", price: "Rp52.900", img: "Asset/s100.webp", link: "https://s.shopee.co.id/3LRWxFT1GE?share_channel_code=1" },
-            { title: "Tas Kuliah", cat: "Tas", price: "Rp68.900", img: "Asset/s101.webp", link: "https://s.shopee.co.id/1BN2NHmtUn?share_channel_code=1" },
-            { title: "shoulder bag denim", cat: "Tas", price: "Rp75.000", img: "Asset/s102.webp", link: "https://s.shopee.co.id/6q1P7mKtzU?share_channel_code=1" },
-            { title: "Lunie Bag", cat: "Tas", price: "Rp82.650", img: "Asset/s103.webp", link: "https://s.shopee.co.id/9zyQtXarRI?share_channel_code=1" },
-            { title: "Flat Shoes Wanita Mary Jane", cat: "Alas Kaki", price: "Rp33.990", img: "Asset/s79.webp", link: "https://s.shopee.co.id/6L58IlY7bU?share_channel_code=1" },
-            { title: "Sepatu Flat Oldschool", cat: "Alas Kaki", price: "Rp39.250", img: "Asset/s80.webp", link: "https://s.shopee.co.id/2BFZL7wNZb?share_channel_code=1" },
-            { title: "Ballerina Speedcat", cat: "Alas Kaki", price: "Rp54.725", img: "Asset/s81.webp", link: "https://s.shopee.co.id/4VdUFA2vpK?share_channel_code=1" },
-            { title: "SOVELLA Kiara Sepatu Wanita Loafers", cat: "Alas Kaki", price: "Rp195.000", img: "Asset/s71.webp", link: "https://shopee.co.id/product/424496860/22756984691?channel_code=MyCollection" },
-            { title: "Sepatu Flatshoes Wanita Jaring Mesh", cat: "Alas Kaki", price: "Rp89.188", img: "Asset/s143.webp", link: "https://s.shopee.co.id/20wYAxL4n0?share_channel_code=1" },
-            { title: "KOII sepatu sneakers", cat: "Alas Kaki", price: "Rp89.900", img: "Asset/s63.webp", link: "https://s.shopee.co.id/2qV9vlF848?share_channel_code=1" },
-            { title: "Sepatu Wanita Loafers", cat: "Alas Kaki", price: "Rp52.500", img: "Asset/s144.webp", link: "https://s.shopee.co.id/7puL87RHiz?share_channel_code=1" },
-            { title: "Sepatu Fantofel Wanita", cat: "Alas Kaki", price: "Rp48.900", img: "Asset/s65.webp", link: "https://s.shopee.co.id/4VdNvYaSZj?share_channel_code=1" },
-            { title: "Sandal Flat Wanita", cat: "Alas Kaki", price: "Rp57.000", img: "Asset/s147.webp", link: "https://s.shopee.co.id/9zypiZ7fLU?share_channel_code=1" },
-            { title: "Sandal Platform Renda Polkadot", cat: "Alas Kaki", price: "Rp69.600", img: "Asset/s146.webp", link: "https://s.shopee.co.id/7AeeLDmUCk?share_channel_code=1" },
-            { title: "Sepatu Converro Public Low Black white", cat: "Alas Kaki", price: "Rp114.335", img: "Asset/s72.webp", link: "https://shopee.co.id/product/897815270/23117641983?affiliate_seller_voucher_token=3Yrr9Jdp5h9EVzfhNjNQi9AdKREaLBq3EG3vLg7EAcnoR&channel_code=MyCollection" },
-            { title: "Sepatu Heels Wanita Hak 3 cm", cat: "Alas Kaki", price: "Rp75.000", img: "Asset/s145.webp", link: "https://s.shopee.co.id/9pfPVtePlm?share_channel_code=1" },
-        ];
-        
-        const productsData = [];
-        for (let i = 1; i <= 100; i++) {
-            const template = productTemplates[(i - 1) % productTemplates.length];
-            const volNum = Math.ceil(i / productTemplates.length);
-            let titleStr = i <= productTemplates.length ? template.title : `${template.title} Vol. ${volNum}`;
-
-            let catLabel = "";
-            if (i <= 25) {
-                catLabel = "Atasan";
-            } else if (i <= 50) {
-                catLabel = "Bawahan";
-            } else if (i <= 65) {
-                catLabel = "Outer"; 
-            } else if (i <= 75) {
-                catLabel = "Aksesoris";
-            } else if (i <= 88) {
-                catLabel = "Tas";
-            } else { 
-                catLabel = "Alas Kaki";
-            }
-
-            let waText = `Halo Stylist Pantaskan, saya tertarik untuk membeli produk '${titleStr}' (ID: ${i}) seharga ${template.price}. Saya ingin berkonsultasi mengenai rekomendasi padu padan (mix & match) outfit yang cocok untuk produk ini beserta informasi ketersediaan stoknya. Mohon bantuannya ya, terima kasih!`;
-
-            productsData.push({
-                id: i,
-                title: titleStr,
-                categoryLabel: catLabel,
-                price: template.price,
-                image: template.img,
-                shopeeUrl: template.link,
-                waMessage: encodeURIComponent(waText)
-            });
-        }
-
-        /* 2. RENDER FUNCTIONS */
-        function createProductCard(p) {
-            return `
-                <div class="col-6 col-md-4 col-lg-3">
-                    <div class="card-custom">
-                        <div class="img-container">
-                            <span class="badge-affiliate"><i class="fa-solid fa-bag-shopping"></i> Shopee</span>
-                            <img src="${p.image}" alt="${p.title}" loading="lazy">
-                        </div>
-                        <div class="p-3 d-flex flex-column flex-grow-1 justify-content-between">
-                            <div>
-                                <div class="mb-2">
-                                    <span class="badge-category">${p.categoryLabel}</span>
-                                </div>
-                                <h6 class="product-title" title="${p.title}">${p.title}</h6>
-                                <div class="product-price">${p.price}</div>
-                            </div>
-                            <div class="d-flex flex-column gap-2 mt-auto">
-                                <a href="${p.shopeeUrl}" target="_blank" rel="noopener noreferrer" class="btn-shopee">
-                                    <i class="fa-solid fa-cart-shopping"></i> Beli di Shopee
-                                </a>
-                                <a href="https://api.whatsapp.com/send?phone=6285290956001&text=${p.waMessage}" target="_blank" rel="noopener noreferrer" class="btn-wa-outline">
-                                    <i class="fa-brands fa-whatsapp"></i> Tanya Stylist
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            `;
-        }
-
-        function renderAll() {
-            const homeGrid = document.getElementById("home-katalog-grid");
-            if (homeGrid) homeGrid.innerHTML = productsData.slice(0, 4).map(createProductCard).join("");
-
-            const fullGrid = document.getElementById("full-katalog-grid");
-            if (fullGrid) fullGrid.innerHTML = productsData.map(createProductCard).join("");
-        }
-
-        /* 3. NAVIGATION & INTERACTIONS */
-        function switchTab(pageId) {
-            const pages = ["home", "about", "katalog", "review"];
-            pages.forEach(p => {
-                const pageEl = document.getElementById(`page-${p}`);
-                const navEl = document.getElementById(`nav-${p}`);
-                if (pageEl) {
-                    if (p === pageId) pageEl.classList.remove("d-none");
-                    else pageEl.classList.add("d-none");
-                }
-                if (navEl) {
-                    if (p === pageId) navEl.classList.add("active");
-                    else navEl.classList.remove("active");
-                }
-            });
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-            
-            setTimeout(() => {
-                AOS.refresh();
-            }, 100);
-        }
-
-        function filterKatalog(cat, btn) {
-            document.querySelectorAll(".filter-btn").forEach(b => {
-                b.classList.remove("btn-dark", "active", "shadow-sm");
-                b.style.backgroundColor = "";
-                b.style.borderColor = "";
-                b.classList.add("btn-outline-dark");
-            });
-
-            btn.classList.remove("btn-outline-dark");
-            btn.classList.add("btn-dark", "active", "shadow-sm");
-            btn.style.backgroundColor = "var(--text-primary)";
-            btn.style.borderColor = "var(--text-primary)";
-
-            const fullGrid = document.getElementById("full-katalog-grid");
-            if (!fullGrid) return;
-
-            if (cat === "all") {
-                fullGrid.innerHTML = productsData.map(createProductCard).join("");
-            } else {
-                const filtered = productsData.filter(p => {
-                    if (Array.isArray(cat)) {
-                        return cat.includes(p.categoryLabel);
-                    }
-                    return p.categoryLabel === cat;
-                });
-                fullGrid.innerHTML = filtered.map(createProductCard).join("");
-            }
-        }
-
-        document.addEventListener("DOMContentLoaded", renderAll);
-    </script>
+    <script src="products.js"></script>
 </body>
 </html>
