@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Outfit - Pantaskan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html" title="Kembali ke Homepage">
+                <img src="Asset/logo.png" alt="Pantaskan Logo" class="navbar-logo" style="max-height: 40px; width: auto; object-fit: contain;">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="tentang-kami.html">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="review.html">Review</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artikel.html">Artikel</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="marquee-container">
+        <div class="marquee-track">
+            <span>✨ Curated Outfit &nbsp;&bull;&nbsp; Shopee Affiliate Partner &nbsp;&bull;&nbsp; Free Stylist Consultation &nbsp;&bull;&nbsp; Tetap Pantas di Setiap Aktivitas &nbsp;&bull;&nbsp; Curated Outfit &nbsp;&bull;&nbsp; Shopee Affiliate Partner &nbsp;&bull;&nbsp; Free Stylist Consultation &nbsp;&bull;&nbsp; Tetap Pantas di Setiap Aktivitas &nbsp;&bull;&nbsp;</span>
+        </div>
+    </div>
+
+    <div class="py-5">
+        <div class="container py-3">
+            <div class="text-center mb-4">
+                <span class="text-uppercase fw-bold text-muted d-block mb-2" style="font-size: 0.75rem; letter-spacing: 2px;">Lookbook Directory</span>
+                <h2 class="fw-bold fs-2 mb-2 brand-heading">Katalog & Lookbook Lengkap</h2>
+                <p class="text-muted small">Koleksi variasi busana transisi kurasi lengkap berdasarkan kategori pakaian</p>
+            </div>
+
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
+                <button class="btn btn-sm btn-dark px-3 rounded-pill filter-btn active shadow-sm" style="background-color: var(--text-primary); border-color: var(--text-primary);" onclick="filterKatalog('all', this)">Semua Jenis</button>
+                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog('Atasan', this)">Atasan</button>
+                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog('Bawahan', this)">Bawahan</button>
+                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog(['Outer', 'Aksesoris'], this)">Outer & Aksesoris</button>
+                <button class="btn btn-sm btn-outline-dark px-3 rounded-pill filter-btn shadow-sm" onclick="filterKatalog(['Tas', 'Alas Kaki'], this)">Tas & Alas Kaki</button>
+            </div>
+
+            <div class="row g-3 g-md-4" id="full-katalog-grid"></div>
+        </div>
+    </div>
+
+    <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20berkonsultasi%20terkait%20pilihan%20outfit%20dan%20memesan%20produk%20kami.%20Mohon%20bantuannya ya!" target="_blank" rel="noopener noreferrer" class="floating-wa shadow-lg">
+        <i class="fa-brands fa-whatsapp fs-5"></i>
+        <span>Konsultasi Style</span>
+    </a>
+
+    <footer class="py-5 mt-5 border-top">
+        <div class="container">
+            <div class="row gy-4 mb-4">
+                <div class="col-md-5 text-center text-md-start">
+                    <a href="index.html" class="d-inline-block mb-3"><img src="Asset/logo.png" alt="Logo Pantaskan" style="height: 36px; width: auto;"></a>
+                    <p class="text-muted small mb-3" style="max-width: 360px; font-size: 0.84rem; line-height:1.6;">Platform kurasi padu padan outfit harian yang membantu kamu tampil rapi, percaya diri, dan sesuai di setiap aktivitas.</p>
+                    <div class="d-flex justify-content-center justify-content-md-start gap-2">
+                        <a href="https://www.facebook.com/share/1MFrcYDVis/" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/pantaskan.project/" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@pantaskan.project" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://api.whatsapp.com/send?phone=6285290956001" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://mycollection.shop/collectionverooo" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-solid fa-bag-shopping"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center text-md-start">
+                    <h6 class="fw-bold text-dark mb-3 small">Navigasi Utama</h6>
+                    <ul class="list-unstyled small mb-0 d-flex flex-column gap-2" style="font-size:0.85rem;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="katalog.html">Katalog Outfit</a></li>
+                        <li><a href="review.html">Review</a></li>
+                        <li><a href="artikel.html">Artikel</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-center text-md-start">
+                    <h6 class="fw-bold text-dark mb-3 small">Identitas Bisnis & Kontak</h6>
+                    <p class="text-muted small mb-2" style="font-size:0.85rem;"><i class="fa-solid fa-envelope me-2"></i> pantaskanproject@gmail.com</p>
+                    <p class="text-muted small mb-2" style="font-size:0.85rem;"><i class="fa-brands fa-whatsapp me-2"></i> +62 852-9095-6001</p>
+                    <p class="text-muted small mb-0" style="font-size:0.85rem;"><i class="fa-solid fa-location-dot me-2"></i> Surakarta, Indonesia</p>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: var(--border-color);">
+            <div class="row align-items-center gy-2">
+                <div class="col-md-6 text-center text-md-start"><p class="text-muted small mb-0" style="font-size:0.75rem;">Hak Cipta Dilindungi &copy; 2026 <strong>Pantaskan</strong>. Tetap Pantas di Setiap Aktivitas.</p></div>
+                <div class="col-md-6 text-center text-md-end"><p class="text-muted mb-0" style="font-size:0.75rem;">Tetap Pantas di Setiap Aktivitas.</p></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>
