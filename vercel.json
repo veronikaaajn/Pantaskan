@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/tentang-kami", "destination": "/tentang-kami.html" },
+    { "source": "/katalog", "destination": "/katalog.html" },
+    { "source": "/review", "destination": "/review.html" },
+    { "source": "/artikel", "destination": "/artikel.html" }
+  ]
+}
