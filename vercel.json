@@ -1,17 +1,13 @@
 {
-  "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/trik-mix-and-match",
-      "destination": "/artikel/trik-mix-and-match",
-      "permanent": true
-    }
-  ],
   "rewrites": [
     { "source": "/tentang-kami", "destination": "/tentang-kami.html" },
     { "source": "/katalog", "destination": "/katalog.html" },
     { "source": "/review", "destination": "/review.html" },
     { "source": "/artikel", "destination": "/artikel/index.html" },
-    { "source": "/artikel/:slug", "destination": "/artikel/:slug.html" }
+    { "source": "/artikel/cara-praktis-pilih-outfit", "destination": "/artikel/cara-praktis-pilih-outfit.html" },
+    { "source": "/artikel/satu-outfit-untuk-berbagai-aktivitas", "destination": "/artikel/satu-outfit-untuk-berbagai-aktivitas.html" },
+    { "source": "/artikel/temukan-personal-stylemu", "destination": "/artikel/temukan-personal-stylemu.html" },
+    { "source": "/artikel/belanja-sesuai-budget", "destination": "/artikel/belanja-sesuai-budget.html" },
+    { "source": "/artikel/trik-mix-and-match", "destination": "/artikel/trik-mix-and-match.html" }
   ]
 }
