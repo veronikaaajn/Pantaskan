@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Artikel & Tips Styling - Pantaskan</title>
-    <meta name="description" content="Tips padu padan outfit, mix and match harian, dan panduan tampil rapi sesuai aktivitas bersama Pantaskan.">
+    <meta name="description" content="Tips padu padan outfit, mix and match harian, personal style, dan panduan belanja fashion sesuai budget bersama Pantaskan.">
     <link rel="canonical" href="https://pantaskan.my.id/artikel">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,13 +13,12 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="/" title="Kembali ke Homepage">
                 <img src="Asset/logo.png" alt="Pantaskan Logo" class="navbar-logo" style="max-height: 40px; width: auto; object-fit: contain;">
             </a>
-            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
@@ -27,7 +26,7 @@
                     <li class="nav-item"><a class="nav-link" href="/tentang-kami">Tentang Kami</a></li>
                     <li class="nav-item"><a class="nav-link" href="/katalog">Katalog</a></li>
                     <li class="nav-item"><a class="nav-link" href="/review">Review</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/artikel">Artikel</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/artikel">Artikel</a></li>
                 </ul>
             </div>
         </div>
@@ -35,61 +34,175 @@
 
     <div class="marquee-container">
         <div class="marquee-track">
-            <span>✨ Curated Outfit &nbsp;&bull;&nbsp; Shopee Affiliate Partner &nbsp;&bull;&nbsp; Free Stylist Consultation &nbsp;&bull;&nbsp; Tetap Pantas di Setiap Aktivitas &nbsp;&bull;&nbsp; Curated Outfit &nbsp;&bull;&nbsp; Shopee Affiliate Partner &nbsp;&bull;&nbsp; Free Stylist Consultation &nbsp;&bull;&nbsp; Tetap Pantas di Setiap Aktivitas &nbsp;&bull;&nbsp;</span>
+            <span>&#10024; Curated Outfit &nbsp;&bull;&nbsp; Shopee Affiliate Partner &nbsp;&bull;&nbsp; Free Stylist Consultation &nbsp;&bull;&nbsp; Tetap Pantas di Setiap Aktivitas &nbsp;&bull;&nbsp; Curated Outfit &nbsp;&bull;&nbsp; Shopee Affiliate Partner &nbsp;&bull;&nbsp; Free Stylist Consultation &nbsp;&bull;&nbsp; Tetap Pantas di Setiap Aktivitas &nbsp;&bull;&nbsp;</span>
         </div>
     </div>
 
-    <div class="py-5">
-        <div class="container py-3">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="text-uppercase fw-bold text-muted d-block mb-2" style="font-size: 0.75rem; letter-spacing: 2px;">Fashion Journal & Guide</span>
-                <h2 class="fw-bold fs-2 mb-2 brand-heading">Artikel & Inspirasi Padu Padan</h2>
-                <p class="text-muted small">Tips praktis memilih outfit harian untuk sekolah, kuliah, dan kerja</p>
+    <main class="py-5">
+        <div class="container pt-3 pb-4">
+            <div class="row align-items-end gy-3" data-aos="fade-up">
+                <div class="col-lg-6">
+                    <span class="text-uppercase fw-bold d-block mb-2" style="font-size: 0.75rem; letter-spacing: 2px; color: var(--primary-sage);">Fashion Journal &amp; Guide</span>
+                    <h1 class="fw-bold mb-0 brand-heading" style="font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1.12;">The Style Journal.</h1>
+                </div>
+                <div class="col-lg-6">
+                    <p class="text-muted mb-0" style="font-size: 0.95rem; line-height: 1.65;">
+                        Geser ke kanan untuk membaca panduan praktis persiapan outfit kuliah, gaya serbaguna seharian, menemukan personal style, dan tips belanja sesuai budget. Klik kartu untuk membaca cerita lengkapnya.
+                    </p>
+                </div>
             </div>
+        </div>
 
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card-custom h-100">
-                        <div class="img-container">
-                            <img src="Asset/s112.jpg" alt="Artikel 1">
-                        </div>
-                        <div class="p-4 d-flex flex-column flex-grow-1">
-                            <span class="badge-category mb-2 align-self-start">Style Guide</span>
-                            <h5 class="fw-bold brand-heading mb-2">Rumus Sandwich Rule untuk Outfit Kuliah Seharian</h5>
-                            <p class="text-muted small mb-3">Cara menyamakan warna atasan dan alas kaki agar tampilan simpel terlihat lebih rapi dan terkonsep.</p>
-                            <a href="katalog.html" class="btn-wa-outline mt-auto">Lihat Item Terkait</a>
-                        </div>
+        <div class="journal-scroll-area" id="journalScrollArea">
+            <div class="journal-row">
+
+                <!-- ARTIKEL 1 -->
+                <article class="journal-item journal-reveal" data-bs-toggle="modal" data-bs-target="#modalArtikel1">
+                    <div class="journal-img-wrap">
+                        <img src="Asset/s112.jpg" alt="Bingung Pilih Outfit Sebelum Kuliah? Ini Cara Biar Lebih Praktis!">
+                        <span class="journal-num">01</span>
                     </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card-custom h-100">
-                        <div class="img-container">
-                            <img src="Asset/s113.jpg" alt="Artikel 2">
-                        </div>
-                        <div class="p-4 d-flex flex-column flex-grow-1">
-                            <span class="badge-category mb-2 align-self-start">Capsule Wardrobe</span>
-                            <h5 class="fw-bold brand-heading mb-2">5 Basic Item Wajib Punya biar Nggak Pusing Pilih Baju</h5>
-                            <p class="text-muted small mb-3">Daftar atasan dan bawahan netral yang gampang di-mix & match untuk kelas pagi sampai nongkrong sore.</p>
-                            <a href="katalog.html" class="btn-wa-outline mt-auto">Lihat Item Terkait</a>
-                        </div>
+                    <div class="journal-caption">
+                        <span class="journal-tag">Persiapan Harian</span>
+                        <h2 class="brand-heading">Bingung Pilih Outfit Sebelum Kuliah? Ini Cara Biar Lebih Praktis!</h2>
+                        <p>Siapkan kombinasi pakaian berdasarkan aktivitas harian agar tidak perlu mulai dari nol setiap pagi.</p>
+                        <span class="journal-read-more">Baca Artikel &rarr;</span>
                     </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="card-custom h-100">
-                        <div class="img-container">
-                            <img src="Asset/s114.jpg" alt="Artikel 3">
-                        </div>
-                        <div class="p-4 d-flex flex-column flex-grow-1">
-                            <span class="badge-category mb-2 align-self-start">Tips Belanja</span>
-                            <h5 class="fw-bold brand-heading mb-2">Cara Memilih Warna Baju Sesuai Undertone Kulit</h5>
-                            <p class="text-muted small mb-3">Panduan singkat menentukan warna earth tone atau monokrom yang bikin wajah terlihat lebih cerah.</p>
-                            <a href="katalog.html" class="btn-wa-outline mt-auto">Lihat Item Terkait</a>
+                </article>
+
+                <!-- ARTIKEL 2 -->
+                <article class="journal-item journal-reveal" data-bs-toggle="modal" data-bs-target="#modalArtikel2">
+                    <div class="journal-img-wrap">
+                        <img src="Asset/s113.jpg" alt="Dari Kuliah ke Hangout, Satu Outfit Bisa untuk Berbagai Aktivitas!">
+                        <span class="journal-num">02</span>
+                    </div>
+                    <div class="journal-caption">
+                        <span class="journal-tag">Versatile Fashion</span>
+                        <h2 class="brand-heading">Dari Kuliah ke Hangout, Satu Outfit Bisa untuk Berbagai Aktivitas!</h2>
+                        <p>Satu outfit fleksibel dengan basic shirt dan outer yang pas untuk jadwal padat dari pagi sampai malam.</p>
+                        <span class="journal-read-more">Baca Artikel &rarr;</span>
+                    </div>
+                </article>
+
+                <!-- ARTIKEL 3 -->
+                <article class="journal-item journal-reveal" data-bs-toggle="modal" data-bs-target="#modalArtikel3">
+                    <div class="journal-img-wrap">
+                        <img src="Asset/s114.jpg" alt="Jangan Cuma Ikut Tren! Yuk, Temukan Personal Style-mu Sendiri">
+                        <span class="journal-num">03</span>
+                    </div>
+                    <div class="journal-caption">
+                        <span class="journal-tag">Personal Style</span>
+                        <h2 class="brand-heading">Jangan Cuma Ikut Tren! Yuk, Temukan Personal Style-mu Sendiri</h2>
+                        <p>Kenali warna favorit dan gaya yang bikin kamu percaya diri tanpa harus selalu mengejar semua tren.</p>
+                        <span class="journal-read-more">Baca Artikel &rarr;</span>
+                    </div>
+                </article>
+
+                <!-- ARTIKEL 4 -->
+                <article class="journal-item journal-reveal" data-bs-toggle="modal" data-bs-target="#modalArtikel4">
+                    <div class="journal-img-wrap">
+                        <img src="Asset/s112.jpg" alt="Mau Upgrade Outfit? Belanja Fashion Sesuai Kebutuhan dan Budget!">
+                        <span class="journal-num">04</span>
+                    </div>
+                    <div class="journal-caption">
+                        <span class="journal-tag">Smart Budget</span>
+                        <h2 class="brand-heading">Mau Upgrade Outfit? Belanja Fashion Sesuai Kebutuhan dan Budget!</h2>
+                        <p>Cek isi lemari sebelum belanja dan pilih item serbaguna yang ramah di kantong pelajar maupun first-jobber.</p>
+                        <span class="journal-read-more">Baca Artikel &rarr;</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <!-- MODAL ARTIKEL 1 -->
+        <div class="modal fade" id="modalArtikel1" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+                <div class="modal-content journal-modal-content">
+                    <div class="modal-header border-0 pb-0">
+                        <span class="badge-category">01 &bull; Persiapan Harian</span>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    </div>
+                    <div class="modal-body p-4 p-md-5 pt-3">
+                        <h3 class="brand-heading fw-bold fs-2 mb-4">Bingung Pilih Outfit Sebelum Kuliah? Ini Cara Biar Lebih Praktis!</h3>
+                        <p>Pernah merasa lemari penuh, tetapi tetap bingung mau pakai apa? Apalagi ketika harus berangkat kuliah pagi-pagi atau mengejar jadwal kerja dan magang. Memilih outfit terkadang justru menjadi hal yang menghabiskan waktu.</p>
+                        <p>Salah satu tips fashion yang bisa dicoba adalah menyiapkan kombinasi pakaian berdasarkan aktivitas harian. Pilih beberapa item yang mudah dipadukan agar kamu tidak perlu memulai dari nol setiap pagi.</p>
+                        <p>Melalui katalog fashion dan fitur digital wardrobe Pantaskan, kamu bisa mengeksplorasi koleksi pakaian yang dimiliki serta menemukan inspirasi mix and match sesuai kebutuhan.</p>
+                        <div class="journal-modal-quote">Jadi, tidak perlu bingung terlalu lama di depan lemari. Lebih praktis menentukan outfit, lebih siap menjalani aktivitas!</div>
+                        <div class="mt-4">
+                            <a href="/katalog" class="btn-custom-dark">Eksplorasi Katalog Pantaskan</a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
+
+        <!-- MODAL ARTIKEL 2 -->
+        <div class="modal fade" id="modalArtikel2" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+                <div class="modal-content journal-modal-content">
+                    <div class="modal-header border-0 pb-0">
+                        <span class="badge-category">02 &bull; Versatile Fashion</span>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    </div>
+                    <div class="modal-body p-4 p-md-5 pt-3">
+                        <h3 class="brand-heading fw-bold fs-2 mb-4">Dari Kuliah ke Hangout, Satu Outfit Bisa untuk Berbagai Aktivitas!</h3>
+                        <p>Pagi kuliah, siang rapat organisasi, sore mengerjakan tugas bersama teman, lalu malam lanjut hangout. Jadwal anak muda memang terkadang padat dan berpindah-pindah. Pastinya, kita membutuhkan outfit yang nyaman sekaligus tetap cocok untuk berbagai suasana.</p>
+                        <p>Konsep versatile fashion bisa menjadi solusinya. Pilih pakaian yang mudah dipadukan, seperti basic shirt, jeans, celana bahan, atau outer yang bisa memberikan tampilan berbeda.</p>
+                        <p>Pantaskan menghadirkan inspirasi outfit dan katalog fashion untuk membantumu menemukan kombinasi pakaian yang fleksibel. Dengan memanfaatkan koleksi wardrobe yang sudah dimiliki, kamu bisa menciptakan lebih banyak gaya tanpa harus selalu membeli pakaian baru.</p>
+                        <div class="journal-modal-quote">Satu outfit, banyak aktivitas. Karena tampil stylish tidak harus selalu ribet!</div>
+                        <div class="mt-4">
+                            <a href="/katalog" class="btn-custom-dark">Lihat Outfit Serbaguna</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODAL ARTIKEL 3 -->
+        <div class="modal fade" id="modalArtikel3" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+                <div class="modal-content journal-modal-content">
+                    <div class="modal-header border-0 pb-0">
+                        <span class="badge-category">03 &bull; Personal Style</span>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    </div>
+                    <div class="modal-body p-4 p-md-5 pt-3">
+                        <h3 class="brand-heading fw-bold fs-2 mb-4">Jangan Cuma Ikut Tren! Yuk, Temukan Personal Style-mu Sendiri</h3>
+                        <p>Melihat outfit menarik di TikTok, Instagram, atau Pinterest terkadang membuat kita ingin mencoba semuanya. Namun, tidak semua tren harus diikuti karena setiap orang memiliki karakter, preferensi, dan kebutuhan berpakaian yang berbeda.</p>
+                        <p>Untuk menemukan personal style, kamu bisa mulai dengan mengenali pakaian favorit, warna yang sering digunakan, serta gaya yang membuatmu nyaman dan percaya diri.</p>
+                        <p>Coba eksplorasi isi wardrobe atau lemari digitalmu, lalu padukan kembali pakaian yang sudah dimiliki. Kamu juga bisa mencari referensi melalui katalog fashion Pantaskan untuk menemukan inspirasi kombinasi outfit yang sesuai dengan karaktermu.</p>
+                        <div class="journal-modal-quote">Ingat, fashion bukan tentang harus selalu mengikuti tren, tetapi tentang menemukan gaya yang paling menggambarkan dirimu. Your style, your rules!</div>
+                        <div class="mt-4">
+                            <a href="/katalog" class="btn-custom-dark">Cari Gaya yang Cocok</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODAL ARTIKEL 4 -->
+        <div class="modal fade" id="modalArtikel4" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+                <div class="modal-content journal-modal-content">
+                    <div class="modal-header border-0 pb-0">
+                        <span class="badge-category">04 &bull; Smart Budget</span>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    </div>
+                    <div class="modal-body p-4 p-md-5 pt-3">
+                        <h3 class="brand-heading fw-bold fs-2 mb-4">Mau Upgrade Outfit? Belanja Fashion Sesuai Kebutuhan dan Budget!</h3>
+                        <p>Sebagai pelajar, mahasiswa, atau first-jobber, mengatur pengeluaran tentu menjadi hal penting. Keinginan untuk mencoba berbagai outfit baru sering kali harus disesuaikan dengan budget yang tersedia.</p>
+                        <p>Sebelum belanja, coba periksa kembali isi lemari dan wardrobe-mu. Cari tahu pakaian apa yang sudah dimiliki dan item apa yang benar-benar dibutuhkan. Pilih produk yang mudah dipadukan agar bisa digunakan untuk berbagai aktivitas.</p>
+                        <p>Pantaskan membantu proses pencarian melalui katalog fashion yang berisi pilihan produk dan inspirasi outfit. Dengan sistem affiliate, pengguna juga dapat mengakses tautan pembelian produk melalui Shopee secara praktis.</p>
+                        <div class="journal-modal-quote">Jadi, kamu tetap bisa mengeksplorasi gaya baru tanpa harus asal membeli. Belanja lebih terarah, outfit lebih maksimal! Shop smarter, style better with Pantaskan.</div>
+                        <div class="mt-4">
+                            <a href="/katalog" class="btn-custom-dark">Belanja Terarah di Katalog</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
 
     <a href="https://api.whatsapp.com/send?phone=6285290956001&text=Halo%20Stylist%20Pantaskan,%20saya%20ingin%20berkonsultasi%20terkait%20pilihan%20outfit%20dan%20memesan%20produk%20kami.%20Mohon%20bantuannya ya!" target="_blank" rel="noopener noreferrer" class="floating-wa shadow-lg">
         <i class="fa-brands fa-whatsapp fs-5"></i>
@@ -100,7 +213,7 @@
         <div class="container">
             <div class="row gy-4 mb-4">
                 <div class="col-md-5 text-center text-md-start">
-                    <a href="index.html" class="d-inline-block mb-3"><img src="Asset/logo.png" alt="Logo Pantaskan" style="height: 36px; width: auto;"></a>
+                    <a href="/" class="d-inline-block mb-3"><img src="Asset/logo.png" alt="Logo Pantaskan" style="height: 36px; width: auto;"></a>
                     <p class="text-muted small mb-3" style="max-width: 360px; font-size: 0.84rem; line-height:1.6;">Platform kurasi padu padan outfit harian yang membantu kamu tampil rapi, percaya diri, dan sesuai di setiap aktivitas.</p>
                     <div class="d-flex justify-content-center justify-content-md-start gap-2">
                         <a href="https://www.facebook.com/share/1MFrcYDVis/" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
@@ -121,7 +234,7 @@
                     </ul>
                 </div>
                 <div class="col-md-4 text-center text-md-start">
-                    <h6 class="fw-bold text-dark mb-3 small">Identitas Bisnis & Kontak</h6>
+                    <h6 class="fw-bold text-dark mb-3 small">Identitas Bisnis &amp; Kontak</h6>
                     <p class="text-muted small mb-2" style="font-size:0.85rem;"><i class="fa-solid fa-envelope me-2"></i> pantaskanproject@gmail.com</p>
                     <p class="text-muted small mb-2" style="font-size:0.85rem;"><i class="fa-brands fa-whatsapp me-2"></i> +62 852-9095-6001</p>
                     <p class="text-muted small mb-0" style="font-size:0.85rem;"><i class="fa-solid fa-location-dot me-2"></i> Surakarta, Indonesia</p>
@@ -137,6 +250,27 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ duration: 800, once: true });</script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        const journalScroll = document.getElementById('journalScrollArea');
+        const journalItems = document.querySelectorAll('.journal-reveal');
+
+        if (journalScroll && 'IntersectionObserver' in window) {
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { root: journalScroll, threshold: 0.15 });
+
+            journalItems.forEach((item) => obs.observe(item));
+        } else {
+            journalItems.forEach((item) => item.classList.add('is-visible'));
+        }
+    </script>
 </body>
 </html>
+
