@@ -1,13 +1,9 @@
 {
+  "trailingSlash": false,
   "redirects": [
     {
-      "source": "/artikel/:slug*",
-      "destination": "/trik-mix-and-match/:slug*",
-      "permanent": true
-    },
-    {
-      "source": "/artikel",
-      "destination": "/trik-mix-and-match",
+      "source": "/trik-mix-and-match",
+      "destination": "/artikel/trik-mix-and-match",
       "permanent": true
     }
   ],
@@ -15,7 +11,7 @@
     { "source": "/tentang-kami", "destination": "/tentang-kami.html" },
     { "source": "/katalog", "destination": "/katalog.html" },
     { "source": "/review", "destination": "/review.html" },
-    { "source": "/trik-mix-and-match", "destination": "/artikel/index.html" },
-    { "source": "/trik-mix-and-match/:slug", "destination": "/artikel/:slug.html" }
+    { "source": "/artikel", "destination": "/artikel/index.html" },
+    { "source": "/artikel/:slug", "destination": "/artikel/:slug.html" }
   ]
 }
