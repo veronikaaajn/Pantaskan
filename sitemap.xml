@@ -25,4 +25,11 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  </url>
+  <url><loc>https://pantaskan.my.id/artikel1.html</loc></url>
+  <url><loc>https://pantaskan.my.id/artikel2.html</loc></url>
+  <url><loc>https://pantaskan.my.id/artikel3.html</loc></url>
+  <url><loc>https://pantaskan.my.id/artikel4.html</loc></url>
+  <url><loc>https://pantaskan.my.id/artikel5.html</loc></url>
+  </url>
 </urlset>
